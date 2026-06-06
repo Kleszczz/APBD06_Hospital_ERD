@@ -1,0 +1,6 @@
+@APBD05_Hospital_ERD_HostAddress = http://localhost:5143
+
+GET {{APBD05_Hospital_ERD_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
